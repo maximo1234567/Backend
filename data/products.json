@@ -1,0 +1,15 @@
+[
+  {
+    "id": 1,
+    "title": "Auriculares Gamer",
+    "description": "Sonido 7.1",
+    "code": "AUR-001",
+    "price": 40000,
+    "status": true,
+    "stock": 12,
+    "category": "audio",
+    "thumbnails": [
+      "img/a1.png"
+    ]
+  }
+]
